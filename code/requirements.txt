@@ -1,0 +1,10 @@
+sentence-transformers==3.4.1
+faiss-cpu==1.9.0.post1
+rank-bm25==0.2.2
+beautifulsoup4==4.13.4
+pdfminer.six==20231228
+pandas==2.2.3
+tqdm==4.67.1
+numpy==1.26.4
+python-dotenv==1.1.0
+openai>=1.0.0
